@@ -1,0 +1,168 @@
+{
+	"version": 1,
+	"generatedAt": "2026-12-08T08:42:37.312Z",
+	"shardSize": 100,
+	"shards": 4,
+	"labels": [
+		{
+			"name": "+",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "AI",
+			"color": "065c4a",
+			"description": null
+		},
+		{
+			"name": "Angular",
+			"color": "ba4000",
+			"description": "angular related"
+		},
+		{
+			"name": "C#",
+			"color": "145c3b",
+			"description": null
+		},
+		{
+			"name": "chrome",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "css",
+			"color": "ee7aee",
+			"description": null
+		},
+		{
+			"name": "data",
+			"color": "e8d08b",
+			"description": ""
+		},
+		{
+			"name": "diary",
+			"color": "0f3bd7",
+			"description": "daily journal"
+		},
+		{
+			"name": "duplicate",
+			"color": "cccccc",
+			"description": null
+		},
+		{
+			"name": "enhancement",
+			"color": "84b6eb",
+			"description": null
+		},
+		{
+			"name": "Git",
+			"color": "52c3ff",
+			"description": null
+		},
+		{
+			"name": "iamMark",
+			"color": "108c38",
+			"description": "iam specific markdown usage"
+		},
+		{
+			"name": "interview",
+			"color": "b39a53",
+			"description": null
+		},
+		{
+			"name": "invalid",
+			"color": "e6e6e6",
+			"description": null
+		},
+		{
+			"name": "javascript",
+			"color": "a890ff",
+			"description": null
+		},
+		{
+			"name": "Knowledge Share",
+			"color": "868fff",
+			"description": null
+		},
+		{
+			"name": "markdown",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "math",
+			"color": "a0a3b6",
+			"description": null
+		},
+		{
+			"name": "memorize",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "pattern",
+			"color": "2f3a8f",
+			"description": null
+		},
+		{
+			"name": "question",
+			"color": "cc317c",
+			"description": null
+		},
+		{
+			"name": "RX",
+			"color": "0bd826",
+			"description": "ReactiveX"
+		},
+		{
+			"name": "S-Lang",
+			"color": "5a118c",
+			"description": "s language"
+		},
+		{
+			"name": "svg",
+			"color": "5d860d",
+			"description": null
+		},
+		{
+			"name": "syntax",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "tag1",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "tag2",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "test",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "testit",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "testitb",
+			"color": "3cd7f7",
+			"description": null
+		},
+		{
+			"name": "todo",
+			"color": "f27d40",
+			"description": null
+		},
+		{
+			"name": "会",
+			"color": "0e5eb5",
+			"description": ""
+		}
+	]
+}

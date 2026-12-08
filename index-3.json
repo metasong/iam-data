@@ -1,0 +1,458 @@
+{
+	"version": 1,
+	"shard": 3,
+	"docs": [
+		{
+			"title": "iam-next live test 2026-11-23T21:20:17.235Z",
+			"summary": "written by the iam-next live test, safe to delete",
+			"imageData": "",
+			"id": 327,
+			"createDate": "2026-11-23T21:20:17.000Z",
+			"updateDate": "2026-11-23T21:20:25.000Z",
+			"format": "md",
+			"isDeleted": true,
+			"tag": []
+		},
+		{
+			"title": "iam-next live test 2026-11-23T21:19:55.117Z",
+			"summary": "written by the iam-next live test, safe to delete",
+			"imageData": "",
+			"id": 326,
+			"createDate": "2026-11-23T21:19:55.000Z",
+			"updateDate": "2026-11-23T21:20:04.000Z",
+			"format": "md",
+			"isDeleted": true,
+			"tag": []
+		},
+		{
+			"title": "Angular Autofocus",
+			"summary": "",
+			"imageData": "",
+			"id": 325,
+			"createDate": "2021-11-29T16:43:17.000Z",
+			"updateDate": "2021-11-29T19:25:18.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"tag": [
+				"iamMark",
+				"Angular"
+			],
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Title33232",
+			"summary": "",
+			"imageData": "",
+			"id": 324,
+			"createDate": "2021-11-11T04:24:17.000Z",
+			"updateDate": "2021-12-03T23:06:08.000Z",
+			"format": "md",
+			"isDeleted": true,
+			"tag": []
+		},
+		{
+			"title": "Javascript",
+			"summary": "",
+			"imageData": "",
+			"id": 323,
+			"contentSha": "b78e8c1696928d5e782bd6494517b757ff9815b8",
+			"createDate": "2021-11-10T20:39:31.000Z",
+			"updateDate": "2021-11-10T20:39:33.000Z",
+			"format": "md",
+			"isDeleted": true,
+			"tag": []
+		},
+		{
+			"title": "dnspy",
+			"summary": "",
+			"imageData": "",
+			"id": 322,
+			"createDate": "2020-08-29T03:12:28.000Z",
+			"updateDate": "2021-11-27T06:07:40.000Z",
+			"contentSha": "a1696ad168b0cf8c914604bb66af879a850f0450",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"data"
+			],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "How to delay item in RX",
+			"summary": "",
+			"imageData": "",
+			"id": 321,
+			"createDate": "2020-07-30T16:37:41.000Z",
+			"updateDate": "2023-04-25T15:59:37.000Z",
+			"contentSha": "a92de28b1d47020cc1be52b7163bd8f2e3d89810",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"RX",
+				"C#"
+			],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "RX Join operator",
+			"summary": "",
+			"imageData": "",
+			"id": 320,
+			"createDate": "2020-07-29T14:58:09.000Z",
+			"updateDate": "2021-11-12T16:31:19.000Z",
+			"contentSha": "863ec73f1092d62b48e1ea58217e3f4c12f541b5",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Css ",
+			"summary": "",
+			"imageData": "",
+			"id": 319,
+			"createDate": "2020-07-20T23:12:30.000Z",
+			"updateDate": "2021-12-01T15:02:16.000Z",
+			"contentSha": "d9215723970c31adf01d977c1d784c2f7decd257",
+			"format": "md",
+			"isDeleted": true,
+			"tag": []
+		},
+		{
+			"title": "Iam Design&Development",
+			"summary": "",
+			"imageData": "",
+			"id": 318,
+			"createDate": "2020-07-07T15:47:35.000Z",
+			"updateDate": "2020-07-07T15:48:44.000Z",
+			"contentSha": "1d8c3936ffbc54039e2bf9aa24e48d692ad1a6d9",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Title-te",
+			"summary": "",
+			"imageData": "",
+			"id": 317,
+			"createDate": "2020-07-06T22:35:26.000Z",
+			"updateDate": "2020-07-06T22:38:34.000Z",
+			"contentSha": "82e3db1d3456268e7c754f8907843e429dc40f9e",
+			"format": "md",
+			"isDeleted": true,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "哲言",
+			"summary": "",
+			"imageData": "",
+			"id": 316,
+			"createDate": "2020-07-02T13:31:26.000Z",
+			"updateDate": "2023-02-22T23:31:59.000Z",
+			"contentSha": "636b6e3df6e9576a6ad92c86d2aaf3cce5043b46",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Feat- touch to swipe betwen editing and reading view",
+			"summary": "",
+			"imageData": "",
+			"id": 315,
+			"createDate": "2020-06-23T20:17:48.000Z",
+			"updateDate": "2020-07-05T21:59:26.000Z",
+			"contentSha": "57787afce6feb216121a5db801adce0fae7ac780",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "键盘",
+			"summary": "",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/314/image/20200621T175810122Z-v2-9594f04d7c33188fa2e087943fc60fb8.jpg",
+			"id": 314,
+			"createDate": "2020-06-21T17:56:29.000Z",
+			"updateDate": "2020-06-21T17:58:16.000Z",
+			"contentSha": "52e0f2d3cc56807a30c9c5876493a0420c716e71",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Title44",
+			"summary": "",
+			"imageData": "",
+			"id": 313,
+			"createDate": "2020-06-14T16:17:02.000Z",
+			"updateDate": "2021-12-08T18:22:04.000Z",
+			"contentSha": "75a37b35d9dac26a9783b8e49fefc7c01b37f002",
+			"format": "md",
+			"isDeleted": true,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Auto Sync vscode and visual studio",
+			"summary": "",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/312/image/20251014T150018118Z-image.png",
+			"id": 312,
+			"createDate": "2020-03-11T20:53:09.000Z",
+			"updateDate": "2026-01-21T13:46:23.000Z",
+			"contentSha": "2d84f92dd2681fb125b3578942b980047d9a7129",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Functional Programming - Transducer",
+			"summary": "",
+			"imageData": "https://www.electrical4u.com/electrical/wp-content/uploads/2014/04/closed-loop-control-system-11-3-15.gif",
+			"id": 311,
+			"createDate": "2019-12-29T02:10:46.000Z",
+			"updateDate": "2023-02-03T16:43:36.000Z",
+			"contentSha": "680ae448b08b9d2cf8841e7723fa714fa942a7a5",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"javascript"
+			],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": ".net blog",
+			"summary": "",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/310/image/20200620T014554236Z-IMG_20200613_115036.jpg",
+			"id": 310,
+			"createDate": "2019-12-28T04:51:33.000Z",
+			"updateDate": "2022-04-15T21:21:31.000Z",
+			"contentSha": "ef0ccd1743dd9f20ab3e0c1fbc0ba6da63aefdf8",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Composing Software - The Book",
+			"summary": "",
+			"imageData": "",
+			"id": 309,
+			"createDate": "2019-12-27T20:25:28.000Z",
+			"updateDate": "2022-04-15T21:08:00.000Z",
+			"contentSha": "e1cf85f852635711ee8c87c7752a89bd159585ec",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"javascript"
+			],
+			"enable": [
+				"toc"
+			],
+			"subpage": null,
+			"subPage": [
+				276,
+				286,
+				311
+			]
+		},
+		{
+			"title": "Getting all you can out of a keyboard layout",
+			"summary": "",
+			"imageData": "",
+			"id": 308,
+			"createDate": "2019-11-14T21:05:47.000Z",
+			"updateDate": "2020-06-14T04:29:23.000Z",
+			"contentSha": "43c770c360fbfe12eb6ddb23f21514e66b03fca1",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "AST",
+			"summary": "",
+			"imageData": "https://cdn-images-1.medium.com/max/800/1*M06SPmEAvaMXZ5ls_p3Hxw.png",
+			"id": 307,
+			"createDate": "2018-11-30T03:15:34.000Z",
+			"updateDate": "2018-11-30T07:02:45.000Z",
+			"contentSha": "6cb4a5d8c61e46deec911586e074ec4056a231a0",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "站着把钱赚了，躺着把事办了",
+			"summary": "",
+			"imageData": "",
+			"id": 306,
+			"createDate": "2018-11-20T23:35:11.000Z",
+			"updateDate": "2019-11-14T21:07:47.000Z",
+			"contentSha": "9f568ab640e3b74f41519859c2601c91d129baed",
+			"format": "md",
+			"isDeleted": true,
+			"tag": []
+		},
+		{
+			"title": "Vim",
+			"summary": "",
+			"imageData": "",
+			"id": 305,
+			"createDate": "2018-10-30T23:07:17.000Z",
+			"updateDate": "2023-06-25T21:06:21.000Z",
+			"contentSha": "e7c40a96d9b53fe64336769f1b4bbe0c5eecfa20",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"tag1",
+				"tag2"
+			],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Cvim",
+			"summary": "",
+			"imageData": "",
+			"id": 304,
+			"createDate": "2018-10-29T08:55:17.000Z",
+			"updateDate": "2018-10-30T06:18:02.000Z",
+			"contentSha": "80caab57ad88102c85d627fd1150698160726dc4",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "What is {} + {} in JavaScript",
+			"summary": "",
+			"imageData": "",
+			"id": 303,
+			"createDate": "2018-10-22T13:11:46.000Z",
+			"updateDate": "2023-02-12T23:44:41.000Z",
+			"contentSha": "6ec29ab9cc848139ebd24e51b71cf33068f42881",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"javascript"
+			],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Learn Git",
+			"summary": "",
+			"imageData": "https://marklodato.github.io/visual-git-guide/basic-usage.svg",
+			"id": 302,
+			"createDate": "2018-10-18T08:14:58.000Z",
+			"updateDate": "2023-02-23T14:57:03.000Z",
+			"contentSha": "cea9b5a9c286508d5e9360f94fd106e0d90730a3",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"Git"
+			],
+			"enable": [
+				"toc"
+			],
+			"subPage": []
+		},
+		{
+			"title": "Learn Powershell",
+			"summary": ",ConvertFrom-",
+			"imageData": "",
+			"id": 301,
+			"createDate": "2018-10-18T07:00:27.000Z",
+			"updateDate": "2018-10-23T04:36:54.000Z",
+			"contentSha": "b5b9349f7fcba52c1ccdb641592baa24ba1cdf95",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		}
+	]
+}
