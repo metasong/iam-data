@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"generatedAt": "2026-12-08T08:42:37.312Z",
+	"generatedAt": "2026-12-08T14:13:36.490Z",
 	"shardSize": 100,
 	"shards": 4,
 	"labels": [
@@ -96,8 +96,8 @@
 		},
 		{
 			"name": "memorize",
-			"color": "ededed",
-			"description": null
+			"color": "ff5516",
+			"description": ""
 		},
 		{
 			"name": "pattern",
