@@ -1,14 +1,9 @@
 {
 	"version": 1,
-	"generatedAt": "2026-12-08T14:13:36.490Z",
+	"generatedAt": "2026-12-08T14:15:37.272Z",
 	"shardSize": 100,
 	"shards": 4,
 	"labels": [
-		{
-			"name": "+",
-			"color": "ededed",
-			"description": null
-		},
 		{
 			"name": "AI",
 			"color": "065c4a",
