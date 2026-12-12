@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"generatedAt": "2026-12-12T20:20:19.953Z",
+	"generatedAt": "2026-12-12T20:45:12.979Z",
 	"shardSize": 100,
 	"shards": 4,
 	"labels": [
@@ -148,6 +148,11 @@
 			"name": "todo",
 			"color": "f27d40",
 			"description": null
+		},
+		{
+			"name": "tss",
+			"color": "f2a2d2",
+			"description": ""
 		},
 		{
 			"name": "会",
