@@ -772,15 +772,13 @@
 			"contentId": "732b9c1a2e2f8f90ee7ec1c5ef68f74e84cb3e45",
 			"contentSha": "cf300fd0d1560f5ae68491f1e42cea19a4f76fec",
 			"createDate": "2018-03-13T00:47:51.000Z",
-			"updateDate": "2021-12-09T19:48:18.000Z",
+			"updateDate": "2026-12-13T12:52:00.000Z",
 			"id": 155,
 			"isDeleted": false,
 			"format": "md",
 			"author": "Jason Song <metaseed@gmail.com>",
 			"version": "1.0.0",
-			"tag": [
-				"会"
-			],
+			"tag": [],
 			"enable": [
 				"toc"
 			]
