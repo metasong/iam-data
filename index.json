@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"generatedAt": "2026-12-13T11:18:34.607Z",
+	"generatedAt": "2026-12-13T11:21:18.199Z",
 	"shardSize": 100,
 	"shards": 4,
 	"labels": [
@@ -136,8 +136,8 @@
 		},
 		{
 			"name": "tag2",
-			"color": "ededed",
-			"description": null
+			"color": "45635c",
+			"description": ""
 		},
 		{
 			"name": "test",
