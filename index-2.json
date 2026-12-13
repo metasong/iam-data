@@ -1471,14 +1471,13 @@
 			"contentId": "4063412ffffe76ff0f46f947b0b190fddc931d44",
 			"contentSha": "6a067a2ca27161069b4d96140b6d16da245f9a3f",
 			"createDate": "2018-05-04T00:57:42.000Z",
-			"updateDate": "2022-04-16T02:57:29.000Z",
+			"updateDate": "2026-12-13T13:03:30.000Z",
 			"id": 210,
 			"isDeleted": false,
 			"author": "Jason Song <metaseed@gmail.com>",
 			"version": "1.1.0",
 			"tag": [
-				"pattern",
-				"memorize"
+				"pattern"
 			],
 			"enable": [
 				"toc"
