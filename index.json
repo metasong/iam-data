@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"generatedAt": "2026-12-13T11:21:18.199Z",
+	"generatedAt": "2026-12-13T11:31:54.909Z",
 	"shardSize": 100,
 	"shards": 4,
 	"labels": [
@@ -13,11 +13,6 @@
 			"name": "Angular",
 			"color": "ba4000",
 			"description": "angular related"
-		},
-		{
-			"name": "bbbww",
-			"color": "b0d1d9",
-			"description": ""
 		},
 		{
 			"name": "C#",
