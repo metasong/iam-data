@@ -695,14 +695,12 @@
 			"imageData": "",
 			"id": 160,
 			"createDate": "2018-03-16T03:05:39.000Z",
-			"updateDate": "2026-08-31T09:16:39.000Z",
+			"updateDate": "2026-12-13T11:39:08.000Z",
 			"format": "md",
 			"isDeleted": false,
 			"author": "Jason Song <metaseed@gmail.com>",
 			"version": "1.0.0",
-			"tag": [
-				"diary"
-			],
+			"tag": [],
 			"subPage": [],
 			"enable": [
 				"toc"
