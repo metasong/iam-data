@@ -967,14 +967,12 @@
 			"imageData": "",
 			"id": 241,
 			"createDate": "2018-06-04T06:40:36.000Z",
-			"updateDate": "2022-03-10T15:27:25.000Z",
+			"updateDate": "2026-12-13T12:46:05.000Z",
 			"format": "md",
 			"isDeleted": false,
 			"author": "Jason Song <metaseed@gmail.com>",
 			"version": "1.0.0",
-			"tag": [
-				"todo"
-			],
+			"tag": [],
 			"subPage": [],
 			"enable": [
 				"toc"
