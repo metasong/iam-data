@@ -367,15 +367,13 @@
 			"imageData": "",
 			"id": 305,
 			"createDate": "2018-10-30T23:07:17.000Z",
-			"updateDate": "2026-12-12T21:00:13.000Z",
+			"updateDate": "2026-12-13T12:41:21.000Z",
 			"contentSha": "e7c40a96d9b53fe64336769f1b4bbe0c5eecfa20",
 			"format": "md",
 			"isDeleted": false,
 			"author": "Jason Song <metaseed@gmail.com>",
 			"version": "1.0.0",
-			"tag": [
-				"tag2"
-			],
+			"tag": [],
 			"enable": [
 				"toc"
 			]
